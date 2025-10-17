@@ -14,6 +14,12 @@
                     <h3>Register Akun Baru</h3>
                 </div>
                 <div class="card-body">
+                    <?php if (isset($error_message)): ?>
+                        <div class="alert alert-danger" role="alert">
+                            <?php echo htmlspecialchars($error_message); ?>
+                        </div>
+                    <?php endif; ?>
+
                     <form action="http://orang-hilang.test/auth/processRegister" method="POST">
                         <div class="mb-3">
                             <label for="username" class="form-label">Username</label>
