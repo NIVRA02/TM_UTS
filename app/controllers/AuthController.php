@@ -36,7 +36,6 @@ class AuthController {
         }
     }
 
-    // ... (method processLogin dan logout tetap sama) ...
     public function processLogin() {
         global $pdo;
         $userModel = new User($pdo);
